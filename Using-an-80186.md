@@ -10,7 +10,12 @@ or the sketch will not function. The 80186 has a different reset procedure. It i
 
 ## Model Selection
 
-The recommended model to use is the Intel 80L186EB. This part was available in three speed bins, any of which are adequate: 80L186EB16, 80L186EB13, 80L186EB8. New old stock is still available but often minimum order quantities apply. They sometimes show up on eBay.
+The recommended model to use is the Intel 80L186EB. This is a 3V variant of the 186 which is convenient as it allows direct connection to the Arduino DUE's GPIO lines with no level shifting.
+
+This CPU was available in three speed bins, any of which are adequate: 80L186EB16, 80L186EB13, 80L186EB8. New old stock is still available but often minimum order quantities apply. They sometimes show up on eBay.
+
+> [!WARNING]  
+> Searches for "80L186EB" sometimes return results for "80C186EB". The 80C186EB was a 5V part, I have not tested it to see if it will function under 3V operation. If you try it, let me know.
 
 ## Connecting the 80186
 
