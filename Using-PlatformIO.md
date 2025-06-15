@@ -32,8 +32,21 @@ You'll next need to choose the correct environment for the board you have. Click
 
 ![image](https://github.com/user-attachments/assets/d34422cc-4875-4ba4-b8ec-09c9f672881a)
 
+> [!WARNING]  
+> You must select an environment instead of using the default, even if you see your board is selected. Otherwise PlatformIO will attempt to build for both boards.
+
 A panel will open at the top of the screen. Select `giga_r1_m7` for Arduino Giga, or `dueUSB` for the DUE.
 
 ![image](https://github.com/user-attachments/assets/85da2b12-a9e4-4bd0-8915-f21ee65a06bb)
+
+# Uploading the Code
+
+Click the little dropdown in the upper right corner of the window, and select Upload.
+
+![image](https://github.com/user-attachments/assets/b24edf63-f1f1-48a6-8ab4-933efb464349)
+
+If you get DFU or other upload errors, make sure you can upload a sketch to your board in the Arduino IDE.
+
+
 
 
